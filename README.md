@@ -136,6 +136,8 @@ Found a bug, or ran it through a real usage limit? Please [open an issue](https:
 
 Successful runs are just as useful as failures, since a full run has not been observed yet.
 
+Development notes (in Traditional Chinese, one file per day) are kept in [`工作紀錄/`](工作紀錄/).
+
 ## License
 
 [MIT](LICENSE)
@@ -264,6 +266,8 @@ python install.py --uninstall
 - `resume.log` 相關片段（位置見〈驗證與排查〉）
 
 成功的紀錄和失敗一樣有幫助，因為目前還沒觀察到完整跑一次的案例。
+
+開發過程記錄在 [`工作紀錄/`](工作紀錄/)（一天一個檔）。
 
 ## 授權
 
